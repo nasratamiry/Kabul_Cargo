@@ -4,6 +4,7 @@ import { Section } from "@/components/ui/Section";
 import { Container } from "@/components/ui/Container";
 import { Link } from "@/i18n/navigation";
 import { SITE_URL } from "@/lib/constants";
+import { NetworkTabs } from "@/components/network/NetworkTabs";
 import type { Metadata } from "next";
 import {
   Globe,
@@ -105,6 +106,8 @@ export default async function NetworkPage({
           </div>
         </Container>
       </section>
+
+      <NetworkTabs active="/network" />
 
       {/* Section 2 – Global Coverage Regions */}
       <Section variant="default">

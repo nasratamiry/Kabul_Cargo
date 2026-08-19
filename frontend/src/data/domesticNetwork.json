@@ -1,0 +1,310 @@
+[
+  {
+    "no": 1,
+    "phones": ["791456111", "744481020", "766369599", "766971599"],
+    "en": {
+      "province": "Kabul",
+      "branch": "Head Office",
+      "address": "Silo Markaz Road, next to the Transport Directorate (Riasat-e-Transport), Jadi-e-Maiwand area, Kabul",
+      "managers": ["Haji Enayatullah Qasemi", "Burhanuddin Hamdard", "Farid"]
+    },
+    "fa": {
+      "province": "کابل",
+      "branch": "دفتر مرکزی",
+      "address": "سرک سیلو مرکز، پهلوی ریاست ترانسپورت، ساحه جاده میوند، کابل",
+      "managers": ["حاجی عنایت‌الله قاسمی", "برهان‌الدین همدرد", "فرید"]
+    },
+    "ps": {
+      "province": "کابل",
+      "branch": "مرکزي دفتر",
+      "address": "د سیلو مرکز سړک، د ترانسپورت ریاست ترڅنګ، د جادې میوند سیمه، کابل",
+      "managers": ["حاجي عنایت‌الله قاسمي", "برهان‌الدین همدرد", "فرید"]
+    }
+  },
+  {
+    "no": 2,
+    "phones": ["776327277", "744206021"],
+    "en": {
+      "province": "Kabul",
+      "branch": "Branch 2 - Kabul",
+      "address": "New Mazar-e-Sharif Terminal/Depot, Shakardara District, Kabul",
+      "managers": ["Sulaiman Khan"]
+    },
+    "fa": {
+      "province": "کابل",
+      "branch": "شعبه دوم – کابل",
+      "address": "استگاه/اده جدید مزارشریف، ولسوالی شکردره، کابل",
+      "managers": ["سلیمان خان"]
+    },
+    "ps": {
+      "province": "کابل",
+      "branch": "دویمه څانګه – کابل",
+      "address": "د مزارشریف نوې اډه/ترمینل، شکردره ولسوالي، کابل",
+      "managers": ["سلیمان خان"]
+    }
+  },
+  {
+    "no": 3,
+    "phones": ["784600320"],
+    "en": {
+      "province": "Kabul",
+      "branch": "Branch 3 - Kabul",
+      "address": "Old Mazar-e-Sharif Terminal/Depot, District 17, Kabul",
+      "managers": ["Mohammad Qasim"]
+    },
+    "fa": {
+      "province": "کابل",
+      "branch": "شعبه سوم – کابل",
+      "address": "استگاه/اده کهنه مزارشریف، ناحیه ۱۷، کابل",
+      "managers": ["محمد قاسم"]
+    },
+    "ps": {
+      "province": "کابل",
+      "branch": "درېیمه څانګه – کابل",
+      "address": "د مزارشریف زړه اډه/ترمینل، ۱۷ ناحیه، کابل",
+      "managers": ["محمد قاسم"]
+    }
+  },
+  {
+    "no": 4,
+    "phones": ["796287153", "783298844", "794749036"],
+    "en": {
+      "province": "Balkh",
+      "branch": "Branch 1 - Mazar-e-Sharif",
+      "address": "Alkozai Intersection (Chahar Rahi), Mazar-e-Sharif City",
+      "managers": ["Rahmatullah Hayati", "Ahmad Shoaib Ghafari"]
+    },
+    "fa": {
+      "province": "بلخ",
+      "branch": "شعبه اول – مزارشریف",
+      "address": "چهارراهی الکوزی، شهر مزارشریف",
+      "managers": ["رحمت‌الله حیاتی", "احمد شعیب غفاری"]
+    },
+    "ps": {
+      "province": "بلخ",
+      "branch": "لومړۍ څانګه – مزارشریف",
+      "address": "د الکوزي څلورلاري، مزارشریف ښار",
+      "managers": ["رحمت‌الله حیاتي", "احمد شعیب غفاري"]
+    }
+  },
+  {
+    "no": 5,
+    "phones": ["791791456"],
+    "en": {
+      "province": "Balkh",
+      "branch": "Branch 2 - Mazar-e-Sharif",
+      "address": "Terminal/Depot, Bakhtar Terminal, Mazar-e-Sharif",
+      "managers": ["Hayatullah Rohi"]
+    },
+    "fa": {
+      "province": "بلخ",
+      "branch": "شعبه دوم – مزارشریف",
+      "address": "استگاه/اده ترمینل بختر، مزارشریف",
+      "managers": ["حیات‌الله روحی"]
+    },
+    "ps": {
+      "province": "بلخ",
+      "branch": "دویمه څانګه – مزارشریف",
+      "address": "د بختر ترمینل اډه، مزارشریف",
+      "managers": ["حیات‌الله روحي"]
+    }
+  },
+  {
+    "no": 6,
+    "phones": ["780277691"],
+    "en": {
+      "province": "Jawzjan",
+      "branch": "Sheberghan",
+      "address": "Kabul Terminal/Depot, Sheberghan City",
+      "managers": ["Behroz Sharifi"]
+    },
+    "fa": {
+      "province": "جوزجان",
+      "branch": "شبرغان",
+      "address": "استگاه/اده کابل، شهر شبرغان",
+      "managers": ["بهروز شریفی"]
+    },
+    "ps": {
+      "province": "جوزجان",
+      "branch": "شبرغان",
+      "address": "د کابل اډه/ترمینل، شبرغان ښار",
+      "managers": ["بهروز شریفي"]
+    }
+  },
+  {
+    "no": 7,
+    "phones": ["780277691"],
+    "en": {
+      "province": "Sar-e Pol",
+      "branch": "Sar-e Pol",
+      "address": "Sheberghan Terminal/Depot, Sar-e Pol City",
+      "managers": ["Behroz Sharifi"]
+    },
+    "fa": {
+      "province": "سرپل",
+      "branch": "سرپل",
+      "address": "استگاه/اده شبرغان، شهر سرپل",
+      "managers": ["بهروز شریفی"]
+    },
+    "ps": {
+      "province": "سرپل",
+      "branch": "سرپل",
+      "address": "د شبرغان اډه/ترمینل، سرپل ښار",
+      "managers": ["بهروز شریفي"]
+    }
+  },
+  {
+    "no": 8,
+    "phones": ["786867743", "711867743"],
+    "en": {
+      "province": "Faryab",
+      "branch": "Andkhoy",
+      "address": "Kabul-Mazar Terminal, Andkhoy District, Faryab",
+      "managers": ["Umid Ullah"]
+    },
+    "fa": {
+      "province": "فاریاب",
+      "branch": "اندخوی",
+      "address": "ترمینل کابل-مزار، ولسوالی اندخوی، فاریاب",
+      "managers": ["امیدالله"]
+    },
+    "ps": {
+      "province": "فاریاب",
+      "branch": "اندخوی",
+      "address": "د کابل-مزار ترمینل، اندخوی ولسوالي، فاریاب",
+      "managers": ["امیدالله"]
+    }
+  },
+  {
+    "no": 9,
+    "phones": ["792331520"],
+    "en": {
+      "province": "Faryab",
+      "branch": "Maimana",
+      "address": "Mazar-e-Sharif Terminal/Depot, Maimana City",
+      "managers": ["Umid Ullah"]
+    },
+    "fa": {
+      "province": "فاریاب",
+      "branch": "میمنه",
+      "address": "استگاه/اده مزارشریف، شهر میمنه",
+      "managers": ["امیدالله"]
+    },
+    "ps": {
+      "province": "فاریاب",
+      "branch": "میمنه",
+      "address": "د مزارشریف اډه/ترمینل، میمنه ښار",
+      "managers": ["امیدالله"]
+    }
+  },
+  {
+    "no": 10,
+    "phones": ["787989871", "772612375"],
+    "en": {
+      "province": "Baghlan",
+      "branch": "Central Baghlan",
+      "address": "Kabul Terminal/Depot, Central Baghlan Province",
+      "managers": ["Mohammad Amin", "Abdul Mannan"]
+    },
+    "fa": {
+      "province": "بغلان",
+      "branch": "بغلان مرکزی",
+      "address": "استگاه/اده کابل، مرکز ولایت بغلان",
+      "managers": ["محمد امین", "عبدالمنان"]
+    },
+    "ps": {
+      "province": "بغلان",
+      "branch": "مرکزي بغلان",
+      "address": "د کابل اډه/ترمینل، د بغلان ولایت مرکز",
+      "managers": ["محمد امین", "عبدالمنان"]
+    }
+  },
+  {
+    "no": 11,
+    "phones": ["784963498"],
+    "en": {
+      "province": "Baghlan",
+      "branch": "Pul-e-Khumri",
+      "address": "Pul-e-Khumri City, Baghlan Province",
+      "managers": ["Zakria"]
+    },
+    "fa": {
+      "province": "بغلان",
+      "branch": "پلخمری",
+      "address": "شهر پلخمری، ولایت بغلان",
+      "managers": ["ذکریا"]
+    },
+    "ps": {
+      "province": "بغلان",
+      "branch": "پلخمري",
+      "address": "پلخمري ښار، بغلان ولایت",
+      "managers": ["ذکریا"]
+    }
+  },
+  {
+    "no": 12,
+    "phones": ["780672267", "797709044"],
+    "en": {
+      "province": "Kunduz",
+      "branch": "Kunduz",
+      "address": "New Kabul Port Terminal, adjacent to the Transport Directorate, Kunduz",
+      "managers": ["Haji Gholam Nabi", "Mohammad Nizam"]
+    },
+    "fa": {
+      "province": "کندز",
+      "branch": "کندز",
+      "address": "ترمینل جدید بندر کابل، پهلوی ریاست ترانسپورت، کندز",
+      "managers": ["حاجی غلام نبی", "محمد نظام"]
+    },
+    "ps": {
+      "province": "کندز",
+      "branch": "کندز",
+      "address": "د کابل بندر نوی ترمینل، د ترانسپورت ریاست ترڅنګ، کندز",
+      "managers": ["حاجي غلام نبي", "محمد نظام"]
+    }
+  },
+  {
+    "no": 13,
+    "phones": ["767094454", "774574813", "774920791"],
+    "en": {
+      "province": "Takhar",
+      "branch": "Taloqan",
+      "address": "Kabul Terminal/Depot, Taloqan City",
+      "managers": ["Haji Saber", "Mohammad Rafi", "Mohammad Yousuf"]
+    },
+    "fa": {
+      "province": "تخار",
+      "branch": "تالقان",
+      "address": "استگاه/اده کابل، شهر تالقان",
+      "managers": ["حاجی صابر", "محمد رفیع", "محمد یوسف"]
+    },
+    "ps": {
+      "province": "تخار",
+      "branch": "تالقان",
+      "address": "د کابل اډه/ترمینل، تالقان ښار",
+      "managers": ["حاجي صابر", "محمد رفیع", "محمد یوسف"]
+    }
+  },
+  {
+    "no": 14,
+    "phones": ["797342044", "797545754", "799730782"],
+    "en": {
+      "province": "Badakhshan",
+      "branch": "Faizabad",
+      "address": "Kabul Terminal/Depot, Faizabad City",
+      "managers": ["Ahmad Riaz", "Mohammad Sarwar", "Masoor Jan"]
+    },
+    "fa": {
+      "province": "بدخشان",
+      "branch": "فیض‌آباد",
+      "address": "استگاه/اده کابل، شهر فیض‌آباد",
+      "managers": ["احمد ریاض", "محمد سرور", "منصور جان"]
+    },
+    "ps": {
+      "province": "بدخشان",
+      "branch": "فیض‌آباد",
+      "address": "د کابل اډه/ترمینل، فیض‌آباد ښار",
+      "managers": ["احمد ریاض", "محمد سرور", "منصور جان"]
+    }
+  }
+]

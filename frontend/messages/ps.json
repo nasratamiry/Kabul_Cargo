@@ -8,7 +8,9 @@
     "projects": "پروژې",
     "news": "خبرونه",
     "contact": "اړیکه",
-    "language": "ژبه"
+    "language": "ژبه",
+    "networkInternational": "نړیواله شبکه",
+    "networkDomestic": "کورنۍ شبکه"
   },
   "home": {
     "heroHeadline": "د بار وړلو او لوژستیک. له ۱۵ کلونو څخه زیات باور وړ خدمات.",
@@ -269,6 +271,23 @@
     "ctaTitle": "د فرامرزي لوژستیک ملاتړ ته اړتیا لرئ؟",
     "ctaButton": "د نرخ وړاندیز غوښتنه"
   },
+  "networkDomestic": {
+    "metaTitle": "کورنۍ شبکه — د کابل کارګو څانګې په ټول افغانستان کې",
+    "metaDescription": "د کابل کارګو د ۱۴ کورنیو څانګو پتې، مسؤلین او د اړیکې شمېرې په ۱۰ ولایتونو کې: کابل، بلخ، جوزجان، سرپل، فاریاب، بغلان، کندز، تخار او بدخشان.",
+    "heroTitle": "کورنۍ شبکه",
+    "heroSubtitle": "د کابل کارګو استازیتوبونه په ټول افغانستان کې — په ۱۰ ولایتونو کې ۱۴ څانګې، ستاسو د بار لېږد لپاره چمتو.",
+    "directoryTitle": "څانګې د ولایتونو له مخې",
+    "filterLabel": "د ولایت له مخې د څانګو لټون",
+    "filterPlaceholder": "د ولایت له مخې ولټوئ…",
+    "noResults": "د دې ولایت لپاره کومه څانګه ونه موندل شوه.",
+    "branchCount": "{count, plural, one {# څانګه} other {# څانګې}}",
+    "columnBranch": "څانګه",
+    "columnAddress": "پته",
+    "columnManagers": "مسؤل/مسؤلین",
+    "columnPhones": "د اړیکې شمېره",
+    "ctaTitle": "له نږدې څانګې څخه د نرخ وړاندیز غواړئ؟",
+    "ctaButton": "د نرخ وړاندیز غوښتنه"
+  },
   "footer": {
     "company": "کمپنۍ",
     "services": "خدمات",
@@ -287,7 +306,8 @@
     "emailValue": "info@kabulcargo.com",
     "logoAlt": "کابل کارګو — د لوژستیک او بار وړلو کمپنۍ",
     "copyright": "© {year} کابل کارګو. ټول حقونه خوندي دي. د فیاگ او نړیوال سوداګرۍ مرکز غړی.",
-    "developedBy": "ډیزاین او پراختیا د "
+    "developedBy": "ډیزاین او پراختیا د ",
+    "domesticNetwork": "کورنۍ شبکه"
   },
   "contactForm": {
     "message": "پیغام",

@@ -20,6 +20,11 @@ const NAV_KEYS = [
   "contact",
 ] as const;
 
+const NETWORK_LINKS = [
+  { href: "/network", labelKey: "networkInternational" },
+  { href: "/network/domestic", labelKey: "networkDomestic" },
+] as const;
+
 const LOCALE_LABELS: Record<string, string> = {
   en: "English",
   fa: "دری",
@@ -32,7 +37,9 @@ export function Header() {
   const pathname = usePathname();
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [languageMenuOpen, setLanguageMenuOpen] = useState(false);
+  const [networkMenuOpen, setNetworkMenuOpen] = useState(false);
   const languageMenuRef = useRef<HTMLDivElement | null>(null);
+  const networkMenuRef = useRef<HTMLLIElement | null>(null);
   const isRtl = locale === "fa" || locale === "ps";
 
   const navHrefs: Record<(typeof NAV_KEYS)[number], string> = {
@@ -48,6 +55,7 @@ export function Header() {
   useEffect(() => {
     setMobileMenuOpen(false);
     setLanguageMenuOpen(false);
+    setNetworkMenuOpen(false);
   }, [pathname]);
 
   useEffect(() => {
@@ -68,6 +76,12 @@ export function Header() {
         !languageMenuRef.current.contains(event.target as Node)
       ) {
         setLanguageMenuOpen(false);
+      }
+      if (
+        networkMenuRef.current &&
+        !networkMenuRef.current.contains(event.target as Node)
+      ) {
+        setNetworkMenuOpen(false);
       }
     };
     document.addEventListener("mousedown", handleClickOutside);
@@ -98,6 +112,54 @@ export function Header() {
                   key === "home"
                     ? pathname === "/"
                     : pathname.startsWith(href);
+                if (key === "network") {
+                  return (
+                    <li key={key} ref={networkMenuRef} className="relative">
+                      <button
+                        type="button"
+                        onClick={() => setNetworkMenuOpen((prev) => !prev)}
+                        aria-haspopup="menu"
+                        aria-expanded={networkMenuOpen}
+                        className={`relative flex items-center gap-1 text-sm font-medium transition-colors duration-200 ${
+                          isActive
+                            ? "text-[rgb(12,81,76)]"
+                            : "text-neutral-600 hover:text-accent"
+                        }`}
+                      >
+                        {t(key)}
+                        <ChevronDown
+                          className={`h-4 w-4 transition-transform duration-200 ${
+                            networkMenuOpen ? "rotate-180" : ""
+                          }`}
+                        />
+                      </button>
+                      <div
+                        className={`absolute start-0 top-full z-50 mt-3 min-w-[13rem] overflow-hidden rounded-lg border border-neutral-200 bg-white shadow-card transition-opacity duration-150 ${
+                          networkMenuOpen
+                            ? "opacity-100"
+                            : "pointer-events-none opacity-0"
+                        }`}
+                        role="menu"
+                      >
+                        {NETWORK_LINKS.map((item) => (
+                          <Link
+                            key={item.href}
+                            href={item.href}
+                            role="menuitem"
+                            onClick={() => setNetworkMenuOpen(false)}
+                            className={`block px-4 py-2.5 text-sm transition-colors ${
+                              pathname === item.href
+                                ? "bg-primary text-white"
+                                : "text-neutral-700 hover:bg-accent-50 hover:text-accent"
+                            }`}
+                          >
+                            {t(item.labelKey)}
+                          </Link>
+                        ))}
+                      </div>
+                    </li>
+                  );
+                }
                 return (
                   <li key={key}>
                     <Link
@@ -211,6 +273,32 @@ export function Header() {
                   key === "home"
                     ? pathname === "/"
                     : pathname.startsWith(href);
+                if (key === "network") {
+                  return (
+                    <li key={key}>
+                      <p className="py-3 px-4 text-base font-medium text-neutral-700">
+                        {t(key)}
+                      </p>
+                      <ul className="space-y-1 ps-4">
+                        {NETWORK_LINKS.map((item) => (
+                          <li key={item.href}>
+                            <Link
+                              href={item.href}
+                              onClick={() => setMobileMenuOpen(false)}
+                              className={`block py-3 px-4 rounded-lg text-base font-medium transition-colors ${
+                                pathname === item.href
+                                  ? "text-[rgb(12,81,76)] bg-accent-50/50"
+                                  : "text-neutral-700 hover:text-accent hover:bg-accent-50"
+                              }`}
+                            >
+                              {t(item.labelKey)}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
+                    </li>
+                  );
+                }
                 return (
                   <li key={key}>
                     <Link
