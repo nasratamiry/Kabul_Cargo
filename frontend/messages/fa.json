@@ -8,7 +8,9 @@
     "projects": "پروژه‌ها",
     "news": "اخبار",
     "contact": "تماس",
-    "language": "زبان"
+    "language": "زبان",
+    "networkInternational": "شبکه بین‌المللی",
+    "networkDomestic": "شبکه داخلی"
   },
   "home": {
     "heroHeadline": "حمل بار و لجستیک. بیش از ۱۵ سال خدمات معتبر.",
@@ -269,6 +271,23 @@
     "ctaTitle": "به پشتیبانی لجستیک فرامرزی نیاز دارید؟",
     "ctaButton": "درخواست پیشنهاد قیمت"
   },
+  "networkDomestic": {
+    "metaTitle": "شبکه داخلی — نمایندگی‌های کابل کارگو در سراسر افغانستان",
+    "metaDescription": "آدرس، مسئولین و شماره‌های تماس ۱۴ نمایندگی داخلی کابل کارگو در ۱۰ ولایت افغانستان: کابل، بلخ، جوزجان، سرپل، فاریاب، بغلان، کندز، تخار و بدخشان.",
+    "heroTitle": "شبکه داخلی",
+    "heroSubtitle": "نمایندگی‌های کابل کارگو در سراسر افغانستان — ۱۴ شعبه در ۱۰ ولایت، آماده انتقال بار شما.",
+    "directoryTitle": "شعبه‌ها بر اساس ولایت",
+    "filterLabel": "جستجوی شعبه‌ها بر اساس ولایت",
+    "filterPlaceholder": "جستجو بر اساس ولایت…",
+    "noResults": "برای این ولایت شعبه‌ای یافت نشد.",
+    "branchCount": "{count, plural, one {# شعبه} other {# شعبه}}",
+    "columnBranch": "شعبه",
+    "columnAddress": "آدرس",
+    "columnManagers": "مسئول/مسئولین",
+    "columnPhones": "شماره تماس",
+    "ctaTitle": "به پیشنهاد قیمت از نزدیک‌ترین شعبه نیاز دارید؟",
+    "ctaButton": "درخواست پیشنهاد قیمت"
+  },
   "footer": {
     "company": "شرکت",
     "services": "خدمات",
@@ -287,7 +306,8 @@
     "emailValue": "info@kabulcargo.com",
     "logoAlt": "کابل کارگو — شرکت لجستیک و حمل بار",
     "copyright": "© {year} کابل کارگو. تمامی حقوق محفوظ است. عضو فیاگ و مرکز تجارت جهانی.",
-    "developedBy": "طراحی و توسعه توسط "
+    "developedBy": "طراحی و توسعه توسط ",
+    "domesticNetwork": "شبکه داخلی"
   },
   "contactForm": {
     "message": "پیام",

@@ -14,6 +14,7 @@ const SERVICE_LINKS = [
   { href: "/services", labelKey: "ourServices" as const },
   { href: "/quote", labelKey: "requestQuote" as const },
   { href: "/network", labelKey: "globalNetwork" as const },
+  { href: "/network/domestic", labelKey: "domesticNetwork" as const },
 ] as const;
 
 const ADDRESS_GOOGLE_MAPS =

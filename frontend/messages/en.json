@@ -8,7 +8,9 @@
     "projects": "Projects",
     "news": "News",
     "contact": "Contact",
-    "language": "Language"
+    "language": "Language",
+    "networkInternational": "International Network",
+    "networkDomestic": "Domestic Network"
   },
   "home": {
     "heroHeadline": "Freight Forwarding & Logistics. 15+ Years of Trusted Service.",
@@ -269,6 +271,23 @@
     "ctaTitle": "Need Cross-Border Logistics Support?",
     "ctaButton": "Request a Quote"
   },
+  "networkDomestic": {
+    "metaTitle": "Domestic Network — Kabul Cargo Branches Across Afghanistan",
+    "metaDescription": "Addresses, managers and phone numbers of Kabul Cargo's 14 domestic branches in 10 Afghan provinces: Kabul, Balkh, Jawzjan, Sar-e Pol, Faryab, Baghlan, Kunduz, Takhar and Badakhshan.",
+    "heroTitle": "Domestic Network",
+    "heroSubtitle": "Kabul Cargo representative offices across Afghanistan — 14 branches in 10 provinces, ready to move your cargo.",
+    "directoryTitle": "Branches by Province",
+    "filterLabel": "Filter branches by province",
+    "filterPlaceholder": "Search by province…",
+    "noResults": "No branch found for this province.",
+    "branchCount": "{count, plural, one {# branch} other {# branches}}",
+    "columnBranch": "Branch",
+    "columnAddress": "Address",
+    "columnManagers": "Manager(s)",
+    "columnPhones": "Phone",
+    "ctaTitle": "Need a quote from your nearest branch?",
+    "ctaButton": "Request a Quote"
+  },
   "footer": {
     "company": "Company",
     "services": "Services",
@@ -287,7 +306,8 @@
     "emailValue": "info@kabulcargo.com",
     "logoAlt": "Kabul Cargo Logistics Company",
     "copyright": "© {year} Kabul Cargo. All rights reserved. Member of FIATA & World Trade Center.",
-    "developedBy": "Design & Development by "
+    "developedBy": "Design & Development by ",
+    "domesticNetwork": "Domestic Network"
   },
   "contactForm": {
     "message": "Message",
